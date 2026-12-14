@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.xlsx
+manifest.json
+pending_seq*.json
+batch_*.json
